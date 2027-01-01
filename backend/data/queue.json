@@ -1,0 +1,47 @@
+{
+  "nextNumber": 6,
+  "counters": {
+    "A": {
+      "name": "Counter A",
+      "serving": {
+        "id": "1798785657299-5",
+        "token": "A004",
+        "name": "sathur",
+        "createdAt": "2027-01-01T06:40:57.299Z",
+        "status": "serving"
+      },
+      "waiting": [],
+      "completed": [
+        {
+          "id": "1798785626458-2",
+          "token": "A001",
+          "name": "indiresh",
+          "createdAt": "2027-01-01T06:40:26.458Z",
+          "status": "completed"
+        },
+        
+        {
+          "id": "1798785642919-4",
+          "token": "A003",
+          "name": "dharnish",
+          "createdAt": "2027-01-01T06:40:42.919Z",
+          "status": "completed"
+        }
+      ]
+    },
+    "B": {
+      "name": "Counter B",
+      "serving": null,
+      "waiting": [],
+      "completed": [
+        {
+          "id": "1798785669376-6",
+          "token": "B005",
+          "name": "rock",
+          "createdAt": "2027-01-01T06:41:09.376Z",
+          "status": "completed"
+        }
+      ]
+    }
+  }
+}
