@@ -40,3 +40,7 @@ Open the Vite URL shown in the terminal (usually http://localhost:5173).
 - `path` builds a safe path to the local data file.
 
 This is a local learning prototype, not a production-ready queue system. It has no authentication, database, multi-user locking, or real-time push updates. Refresh the dashboard or use the Refresh button to see changes made from another browser.
+
+# QueueLess
+QueueLess is a smart queue management system built with React.js and Core Node.js. It allows users to generate tokens, manage multiple service counters, track waiting queues, and view estimated waiting times, making queue management simpler and more efficient.
+
